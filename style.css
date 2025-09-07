@@ -1,0 +1,44 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+p {
+  margin: 0;
+}
+
+.container {
+  max-width: 600px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.timer-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 80px;
+  margin-bottom: 12px;
+}
+
+#timer {
+  flex: 1;
+  font-size: 4em;
+  margin: 20px 0;
+}
+
+#pbar {
+  height: 20px;
+}
+
+#status-text {
+  font-style: italic;
+}
+
+.instructions {
+  margin-top: 20px;
+  font-size: 1.2em;
+}

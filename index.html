@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regra 20-20-20</title>
+    <link rel="stylesheet" href="pico.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <article class="container">
+        <span>Regra 20-20-20</span>
+        <div class="timer-display">
+            <h1 id="timer">20:00</h1>
+            <progress id="pbar" value="0" max="100" />
+        </div>
+        <div class="status">
+            <p id="status-text">A cada 20 minutos, olhe para algo a 20 metros de distância por 20 segundos</p>
+        </div>
+        <button id="break-button" class="break-button" style="display: none;">Iniciar Pausa (20s)</button>
+        <div class="instructions">
+            <p>💻 Trabalhe por 20 minutos</p>
+            <p>👀 Olhe para longe por 20 segundos</p>
+            <p>🔄 Repita o ciclo</p>
+        </div>
+    </article>
+    <audio id="notification-sound" preload="auto">
+        <source src="data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBj+a2/LDciUFLIHO8tiJNwgZaLvt559NEAxQp+PwtmMcBjiR1/LMeSwFJHfH8N2QQAoUXrTp66hVFApGn+DyvmQdCTGH0fPTgjMGHm7A7+OZURE=" type="audio/wav">
+    </audio>
+    <script src="script.js"></script>
+</body>
+</html>
